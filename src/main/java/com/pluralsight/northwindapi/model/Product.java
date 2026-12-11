@@ -19,20 +19,39 @@ public class Product {
         this.unitsInStock = unitsInStock;
     }
 
+    public Integer getProductId() {
+        return productId;
+    }
+
     public void setProductId(Integer productId) {
         this.productId = productId;
+    }
+
+    public String getProductName() {
+        return productName;
     }
 
     public void setProductName(String productName) {
         this.productName = productName;
     }
 
+    public double getUnitPrice() {
+        return unitPrice;
+    }
+
     public void setUnitPrice(double unitPrice) {
         this.unitPrice = unitPrice;
+    }
+
+    public int getUnitsInStock() {
+        return unitsInStock;
     }
 
     public void setUnitsInStock(int unitsInStock) {
         this.unitsInStock = unitsInStock;
     }
 }
+
+
+
 
