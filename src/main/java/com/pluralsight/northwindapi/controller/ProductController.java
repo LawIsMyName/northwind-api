@@ -39,6 +39,8 @@ public class ProductController {
 
         product.setProductId(products.size() + 1);
 
+        products.add(product);
+
         return product;
     }
 }
