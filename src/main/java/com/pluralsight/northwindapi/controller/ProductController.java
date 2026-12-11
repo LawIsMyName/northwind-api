@@ -1,6 +1,7 @@
 package com.pluralsight.northwindapi.controller;
 
 import com.pluralsight.northwindapi.model.Product;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -18,5 +19,10 @@ public class ProductController {
         products.add(new Product(2, "Chang", 19.00, 17));
         products.add(new Product(3, "Aniseed Syrup", 10.00, 13));
         products.add(new Product(4, "Chef Anton's Cajun Seasoning", 22.00, 53));
+    }
+
+    @GetMapping
+    public List<Product> getAllProducts() {
+        return products;
     }
 }
