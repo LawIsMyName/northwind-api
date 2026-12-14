@@ -110,14 +110,68 @@ collection:
         store: true
       rebuildPath: true
   - url: http://localhost:8080/api/products/100
-    name: "GET by ID 404 message "
+    name: GET by ID 404 (Products)
     meta:
       id: req_99811a5b8f6a431fb92f2caedb226339
       created: 1797277570956
-      modified: 1797277576551
+      modified: 1797278904471
       isPrivate: false
       description: ""
       sortKey: -1797024941814
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers
+    name: GET all suppliers
+    meta:
+      id: req_a59e7180b3c542fea171529bd6cc36c3
+      created: 1797278623644
+      modified: 1797278635713
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941489
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/2
+    name: GET suppliers by ID
+    meta:
+      id: req_62733ab58099471a807d41eceb702abe
+      created: 1797278684333
+      modified: 1797278697433
+      isPrivate: false
+      description: ""
+      sortKey: -1797015294751.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/102
+    name: GET by ID (Suppliers)
+    meta:
+      id: req_06ae884d60f047e085a6506d5a624912
+      created: 1797278878394
+      modified: 1797278883738
+      isPrivate: false
+      description: ""
+      sortKey: -1797010471382.75
     method: GET
     settings:
       renderRequestBody: true
