@@ -3,6 +3,7 @@ package com.pluralsight.northwindapi.controller;
 import com.pluralsight.northwindapi.model.Supplier;
 import com.pluralsight.northwindapi.repository.SupplierRepository;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -21,5 +22,10 @@ public class SupplierController {
     @GetMapping
     public List<Supplier> getAllSuppliers() {
         return supplierRepository.findAll();
+    }
+
+    @GetMapping("/{id}")
+    public Supplier getSupplierById(@PathVariable Integer id) {
+        return supplierRepository.findById(id).orElse(null);
     }
 }
