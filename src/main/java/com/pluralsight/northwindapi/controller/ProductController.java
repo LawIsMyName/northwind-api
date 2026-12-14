@@ -1,48 +1,29 @@
 package com.pluralsight.northwindapi.controller;
 
 import com.pluralsight.northwindapi.model.Product;
+import com.pluralsight.northwindapi.repository.ProductRepository;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/products")
 public class ProductController {
 
-    private final List<Product> products = new ArrayList<>();
+    private final ProductRepository productRepository;
 
-    public ProductController() {
-        products.add(new Product(1, "Chai", 18.00, 39));
-        products.add(new Product(2, "Chang", 19.00, 17));
-        products.add(new Product(3, "Aniseed Syrup", 10.00, 13));
-        products.add(new Product(4, "Chef Anton's Cajun Seasoning", 22.00, 53));
+    public ProductController(ProductRepository productRepository) {
+        this.productRepository = productRepository;
     }
 
     @GetMapping
     public List<Product> getAllProducts() {
-        return products;
+        return productRepository.findAll();
     }
 
     @GetMapping("/{id}")
     public Product getProductById(@PathVariable Integer id) {
-
-        for (Product product : products) {
-            if (product.getProductId().equals(id)) {
-                return product;
-            }
-        }
-
-        return null;
+        return productRepository.findById(id).orElse(null);
     }
 
-    @PostMapping
-    public Product addProduct(@RequestBody Product product) {
-
-        product.setProductId(products.size() + 1);
-
-        products.add(product);
-
-        return product;
-    }
 }
