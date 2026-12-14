@@ -1,22 +1,31 @@
 package com.pluralsight.northwindapi.model;
 
+import jakarta.persistence.*;
+
 import java.math.BigDecimal;
 
-public class Product {
+    @Entity
+    @Table(name = "products")
+    public class Product {
 
-    private Integer productId;
-    private String productName;
-    private double unitPrice;
-    private int unitsInStock;
+        @Id
+        @GeneratedValue(strategy = GenerationType.IDENTITY)
+        @Column(name = "ProductID")
+        private Integer productId;
+
+        @Column(name = "ProductName")
+        private String productName;
+
+        @Column(name = "CategoryID")
+        private Integer categoryId;
+
+        @Column(name = "UnitPrice")
+        private BigDecimal unitPrice;
+
+        @Column(name = "UnitsInStock")
+        private Integer unitsInStock;
 
     public Product() {
-    }
-
-    public Product(Integer productId, String productName, double unitPrice, int unitsInStock) {
-        this.productId = productId;
-        this.productName = productName;
-        this.unitPrice = unitPrice;
-        this.unitsInStock = unitsInStock;
     }
 
     public Integer getProductId() {
@@ -35,11 +44,11 @@ public class Product {
         this.productName = productName;
     }
 
-    public double getUnitPrice() {
+    public BigDecimal getUnitPrice() {
         return unitPrice;
     }
 
-    public void setUnitPrice(double unitPrice) {
+    public void setUnitPrice(BigDecimal unitPrice) {
         this.unitPrice = unitPrice;
     }
 
