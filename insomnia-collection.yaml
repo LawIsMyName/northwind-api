@@ -1,0 +1,129 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: "Northwind "
+meta:
+  id: wrk_e5d7feab82804cb6a52e4b535321ef61
+  created: 1797024922884
+  modified: 1797024922884
+  description: ""
+collection:
+  - url: http://localhost:8080/api/products
+    name: New Request
+    meta:
+      id: req_a8e2a653e18e4c928f91533b9e4800be
+      created: 1797024941789
+      modified: 1797025252301
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941789
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	
+        		"productName": "Mishi Kobe Niku",
+        		"unitPrice": 97.00,
+        		"unitsInStock": 25
+        	}
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: GET all Products
+    meta:
+      id: req_d05a564d9a014b6d8a3a6f82a6bae578
+      created: 1797025062256
+      modified: 1797025112558
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941889
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/77
+    name: GET by ID
+    meta:
+      id: req_c54a32017d1f4a629a2b2fb4e346213d
+      created: 1797025099667
+      modified: 1797277537727
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941839
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/5
+    name: GET Mishi Kobe Niku
+    meta:
+      id: req_1f7b89a40ee7444cb80ea68535d3d6b4
+      created: 1797025144597
+      modified: 1797025179432
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941689
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: GET Five Products
+    meta:
+      id: req_b88e89f6bbe646b09c541234ff01ec04
+      created: 1797025349668
+      modified: 1797025362628
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941589
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/100
+    name: "GET by ID 404 message "
+    meta:
+      id: req_99811a5b8f6a431fb92f2caedb226339
+      created: 1797277570956
+      modified: 1797277576551
+      isPrivate: false
+      description: ""
+      sortKey: -1797024941814
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
