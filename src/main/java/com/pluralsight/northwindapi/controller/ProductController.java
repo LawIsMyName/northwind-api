@@ -73,4 +73,9 @@ public class ProductController {
 
         return productService.searchByName(name);
     }
+
+    @GetMapping("/category/{categoryId}")
+    public List<Product> getProductsByCategory(@PathVariable int categoryId) {
+        return productService.getProductsByCategory(categoryId);
+    }
 }
