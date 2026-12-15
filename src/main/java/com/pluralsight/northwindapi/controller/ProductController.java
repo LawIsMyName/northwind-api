@@ -42,4 +42,16 @@ public class ProductController {
 
         return ResponseEntity.status(HttpStatus.CREATED).body(savedProduct);
     }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<Product> updateProduct(@PathVariable int id, @RequestBody Product product) {
+
+        if (!productService.productExists(id)) {
+            return ResponseEntity.notFound().build();
+        }
+
+        Product updatedProduct = productService.updateProduct(id, product);
+
+        return ResponseEntity.ok(updatedProduct);
+    }
 }
