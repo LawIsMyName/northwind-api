@@ -1,7 +1,10 @@
 package com.pluralsight.northwindapi.service;
 
+import com.pluralsight.northwindapi.model.Product;
 import com.pluralsight.northwindapi.repository.ProductRepository;
 import org.springframework.stereotype.Service;
+
+import java.util.List;
 
 @Service
 public class ProductService {
@@ -11,4 +14,9 @@ public class ProductService {
     public ProductService(ProductRepository productRepository) {
         this.productRepository = productRepository;
     }
+
+    public List<Product> getAllProducts() {
+        return productRepository.findAll();
+    }
+
 }
