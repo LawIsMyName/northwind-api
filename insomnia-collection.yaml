@@ -273,6 +273,111 @@ collection:
             send: true
             store: true
           rebuildPath: true
+      - url: http://localhost:8080/api/products/search
+        name: GET products by partial name
+        meta:
+          id: req_b8bba52be6134ed19222814ec5c76b5a
+          created: 1797370457445
+          modified: 1797370907147
+          isPrivate: false
+          description: ""
+          sortKey: -1797363403452
+        method: GET
+        parameters:
+          - name: name
+            value: ch
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/search
+        name: GET products by uppercase
+        meta:
+          id: req_fa7f54a7ef2545e0a6e02e30b1b3d89c
+          created: 1797370553327
+          modified: 1797370909885
+          isPrivate: false
+          description: ""
+          sortKey: -1797363403352
+        method: GET
+        parameters:
+          - name: name
+            value: CHAI
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/search
+        name: GET products by query (no matches)
+        meta:
+          id: req_fb4901898d2f41c7b8f94636c12791d4
+          created: 1797370597363
+          modified: 1797370911824
+          isPrivate: false
+          description: ""
+          sortKey: -1797363403252
+        method: GET
+        parameters:
+          - name: name
+            value: zzz
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/category/1
+        name: GET products by category
+        meta:
+          id: req_3e2f70d3f3b04a068aef9132dff48faf
+          created: 1797370648043
+          modified: 1797370913783
+          isPrivate: false
+          description: ""
+          sortKey: -1797363403152
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/category/99
+        name: GET products by category (non-existing)
+        meta:
+          id: req_9d4f0170231c497a8b65487a7b4aecd7
+          created: 1797370701576
+          modified: 1797370915327
+          isPrivate: false
+          description: ""
+          sortKey: -1797363403052
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
   - name: Suppliers
     meta:
       id: fld_fe2c7b69e450450e8e754a26c96e41df
@@ -360,109 +465,3 @@ collection:
       modified: 1797370734563
       sortKey: -1797370734563
       description: ""
-    children:
-      - url: http://localhost:8080/api/products/search
-        name: GET products by partial name
-        meta:
-          id: req_b8bba52be6134ed19222814ec5c76b5a
-          created: 1797370457445
-          modified: 1797370741193
-          isPrivate: false
-          description: ""
-          sortKey: -1797370741117
-        method: GET
-        parameters:
-          - name: name
-            value: ch
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/api/products/search
-        name: GET products by uppercase
-        meta:
-          id: req_fa7f54a7ef2545e0a6e02e30b1b3d89c
-          created: 1797370553327
-          modified: 1797370744364
-          isPrivate: false
-          description: ""
-          sortKey: -1797370741017
-        method: GET
-        parameters:
-          - name: name
-            value: CHAI
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/api/products/search
-        name: GET products by query (no matches)
-        meta:
-          id: req_fb4901898d2f41c7b8f94636c12791d4
-          created: 1797370597363
-          modified: 1797370747915
-          isPrivate: false
-          description: ""
-          sortKey: -1797370740917
-        method: GET
-        parameters:
-          - name: name
-            value: zzz
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/api/products/category/1
-        name: GET products by category
-        meta:
-          id: req_3e2f70d3f3b04a068aef9132dff48faf
-          created: 1797370648043
-          modified: 1797370750306
-          isPrivate: false
-          description: ""
-          sortKey: -1797370740817
-        method: GET
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:8080/api/products/category/99
-        name: GET products by category (non-existing)
-        meta:
-          id: req_9d4f0170231c497a8b65487a7b4aecd7
-          created: 1797370701576
-          modified: 1797370752569
-          isPrivate: false
-          description: ""
-          sortKey: -1797370740717
-        method: GET
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
