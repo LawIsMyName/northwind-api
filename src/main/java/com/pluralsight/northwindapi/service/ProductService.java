@@ -27,4 +27,8 @@ public class ProductService {
     public Product addProduct(Product product) {
         return productRepository.save(product);
     }
+
+    public boolean productExists(int id) {
+        return productRepository.existsById(id);
+    }
 }
