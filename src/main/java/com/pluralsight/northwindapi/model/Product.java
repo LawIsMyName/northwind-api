@@ -52,7 +52,7 @@ public class Product {
         this.unitPrice = unitPrice;
     }
 
-    public int getUnitsInStock() {
+    public Integer getUnitsInStock() {
         return unitsInStock;
     }
 
