@@ -378,6 +378,59 @@ collection:
             send: true
             store: true
           rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: Create Product With Category
+        meta:
+          id: req_c8a78c6c4c8d452b8d0c62fb44d94a88
+          created: 1797621540594
+          modified: 1797621662034
+          isPrivate: false
+          description: ""
+          sortKey: -1797621540594
+        method: POST
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: Create Product Without Stock
+        meta:
+          id: req_5b533710e265488381082cfaa68ca9bb
+          created: 1797621677771
+          modified: 1797621690360
+          isPrivate: false
+          description: ""
+          sortKey: -1797617358338
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "productName": "Test Product Without Stock",
+                "unitPrice": 12.99,
+                "categoryId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
   - name: Suppliers
     meta:
       id: fld_fe2c7b69e450450e8e754a26c96e41df
