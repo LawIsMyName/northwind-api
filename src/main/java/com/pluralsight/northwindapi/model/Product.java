@@ -4,26 +4,26 @@ import jakarta.persistence.*;
 
 import java.math.BigDecimal;
 
-    @Entity
-    @Table(name = "products")
-    public class Product {
+@Entity
+@Table(name = "products")
+public class Product {
 
-        @Id
-        @GeneratedValue(strategy = GenerationType.IDENTITY)
-        @Column(name = "ProductID")
-        private Integer productId;
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "ProductID")
+    private Integer productId;
 
-        @Column(name = "ProductName")
-        private String productName;
+    @Column(name = "ProductName")
+    private String productName;
 
-        @Column(name = "CategoryID")
-        private Integer categoryId;
+    @Column(name = "CategoryID")
+    private Integer categoryId;
 
-        @Column(name = "UnitPrice")
-        private BigDecimal unitPrice;
+    @Column(name = "UnitPrice")
+    private BigDecimal unitPrice;
 
-        @Column(name = "UnitsInStock")
-        private Integer unitsInStock;
+    @Column(name = "UnitsInStock")
+    private Integer unitsInStock;
 
     public Product() {
     }
@@ -61,12 +61,12 @@ import java.math.BigDecimal;
     }
 
     public Integer getCategoryId() {
-            return categoryId;
-        }
+        return categoryId;
+    }
 
     public void setCategoryId(Integer categoryId) {
-            this.categoryId = categoryId;
-        }
+        this.categoryId = categoryId;
+    }
 }
 
 
