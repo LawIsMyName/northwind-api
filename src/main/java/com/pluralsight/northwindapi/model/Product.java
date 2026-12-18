@@ -59,6 +59,14 @@ import java.math.BigDecimal;
     public void setUnitsInStock(int unitsInStock) {
         this.unitsInStock = unitsInStock;
     }
+
+    public Integer getCategoryId() {
+            return categoryId;
+        }
+
+    public void setCategoryId(Integer categoryId) {
+            this.categoryId = categoryId;
+        }
 }
 
 
