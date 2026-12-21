@@ -7,7 +7,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "categories")
-public class Categories {
+public class Category {
 
     @Id
     @Column(name = "CategoryID")
@@ -21,6 +21,4 @@ public class Categories {
 
     public Category() {
     }
-
-
 }
