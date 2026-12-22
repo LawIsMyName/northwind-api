@@ -53,6 +53,7 @@ public class Order {
     @Column(name = "ShipCountry")
     private String shipCountry;
 
+
     public Order() {
     }
 
@@ -87,4 +88,6 @@ public class Order {
     public void setOrderDate(LocalDate orderDate) {
         this.orderDate = orderDate;
     }
+
+
 }
