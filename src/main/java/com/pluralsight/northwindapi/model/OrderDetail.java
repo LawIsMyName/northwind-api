@@ -55,4 +55,16 @@ public class OrderDetail {
     public BigDecimal getUnitPrice() {
         return unitPrice;
     }
+
+    public void setUnitPrice(BigDecimal unitPrice) {
+        this.unitPrice = unitPrice;
+    }
+
+    public Integer getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(Integer quantity) {
+        this.quantity = quantity;
+    }
 }
