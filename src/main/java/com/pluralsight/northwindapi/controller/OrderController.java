@@ -34,5 +34,15 @@ public class OrderController {
                 .orElseGet(() -> ResponseEntity.notFound().build());
     }
 
+    @GetMapping("/customer/{customerId}")
+    public ResponseEntity<List<Order>> getOrdersByCustomerId(@PathVariable String customerId) {
+        List<Order> orders = orderService.getOrdersByCustomerId(customerId);
+        return ResponseEntity.ok(orders);
+    }
 
+    @GetMapping("/employee/{employeeId}")
+    public ResponseEntity<List<Order>> getOrdersByEmployeeId(@PathVariable int employeeId) {
+        List<Order> orders = orderService.getOrdersByEmployeeId(employeeId);
+        return ResponseEntity.ok(orders);
+    }
 }
