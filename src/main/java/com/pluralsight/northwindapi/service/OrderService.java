@@ -1,12 +1,13 @@
 package com.pluralsight.northwindapi.service;
 
-import com.pluralsight.northwindapi.model.Order;
-import com.pluralsight.northwindapi.model.OrderDetail;
+import com.pluralsight.northwindapi.exception.InvalidOrderException;
+import com.pluralsight.northwindapi.model.*;
 import com.pluralsight.northwindapi.repository.OrderDetailRepository;
 import com.pluralsight.northwindapi.repository.OrderRepository;
 import com.pluralsight.northwindapi.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
@@ -60,6 +61,37 @@ public class OrderService {
 
     public boolean orderExists(int id) {
         return orderRepository.existsById(id);
+    }
+
+    public Order addOrderWithDetails(OrderRequest request) {
+
+        Order order = new Order();
+
+        order.setCustomerId(request.getCustomerId());
+        order.setEmployeeId(request.getEmployeeId());
+        order.setOrderDate(LocalDate.now());
+
+        Order savedOrder = orderRepository.save(order);
+
+        for (OrderItem item : request.getItems()) {
+
+            Optional<Product> product = productRepository.findById(item.getProductId());
+
+            if (product.isEmpty()) {
+                throw new InvalidOrderException("Product not found: " + item.getProductId());
+            }
+
+            OrderDetail orderDetail = new OrderDetail();
+
+            orderDetail.setOrderId(savedOrder.getOrderId());
+            orderDetail.setProductId(item.getProductId());
+            orderDetail.setUnitPrice(product.get().getUnitPrice());
+            orderDetail.setQuantity(item.getQuantity());
+
+            orderDetailRepository.save(orderDetail);
+        }
+
+        return savedOrder;
     }
 }
 
