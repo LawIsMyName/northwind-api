@@ -38,6 +38,14 @@ public class OrderService {
     public void deleteOrder(int id) {
         orderRepository.deleteById(id);
     }
+
+    public List<Order> getOrdersByCustomerId(String customerId) {
+        return orderRepository.findByCustomerId(customerId);
+    }
+
+    public List<Order> getOrdersByEmployeeId(int employeeId) {
+        return orderRepository.findByEmployeeId(employeeId);
+    }
 }
 
 
