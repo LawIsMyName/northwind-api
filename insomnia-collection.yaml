@@ -431,6 +431,219 @@ collection:
             send: true
             store: true
           rebuildPath: true
+      - url: "{{BaseUrl}}/api/products"
+        name: Get all products
+        meta:
+          id: req_7f213700532c4a4eae742c884e1bd1dc
+          created: 1797955589669
+          modified: 1797955788649
+          isPrivate: false
+          description: ""
+          sortKey: -1797955589669
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products"
+        name: "create test "
+        meta:
+          id: req_5fe853f05215485197efacee94a31dc3
+          created: 1797955836326
+          modified: 1797955849734
+          isPrivate: false
+          description: ""
+          sortKey: -1797955245402.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products"
+        name: create test (User)
+        meta:
+          id: req_601c11b361cf4edc827faf7fdcfb97be
+          created: 1797955888411
+          modified: 1797955985162
+          isPrivate: false
+          description: ""
+          sortKey: -1797955073269.25
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6IlJPTEVfVVNFUiIsImlhdCI6MTc5Nzk1NTA5NSwiZXhwIjoxNzk4MDQxNDk1fQ.UWrmq4zafWXIpKZ8U6ryfbNfkd8ONecfbpDHMMjn3RwBWH05dl3JDmfenN1DzRrP
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products"
+        name: create test (admin)
+        meta:
+          id: req_55aa05c343594e64ba2faabcb3e7e2a3
+          created: 1797956006545
+          modified: 1797956023582
+          isPrivate: false
+          description: ""
+          sortKey: -1797954987202.625
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1MTAwLCJleHAiOjE3OTgwNDE1MDB9.6RvdhPG8brIQt3xjX8-f222PxOPo1xK0LMCiMO63pwNRLw4pa3EjM-gdkAHbHrKu
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products/134"
+        name: update test (admin)
+        meta:
+          id: req_c97bac10e2064440a02f830495106871
+          created: 1797956038507
+          modified: 1797956108572
+          isPrivate: false
+          description: ""
+          sortKey: -1797954944169.3125
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 6.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1MTAwLCJleHAiOjE3OTgwNDE1MDB9.6RvdhPG8brIQt3xjX8-f222PxOPo1xK0LMCiMO63pwNRLw4pa3EjM-gdkAHbHrKu
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products/134"
+        name: delete test (user)
+        meta:
+          id: req_82baf6545d42419181b7f37eaacff1bf
+          created: 1797956139232
+          modified: 1797956172404
+          isPrivate: false
+          description: ""
+          sortKey: -1797954922652.6562
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 6.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6IlJPTEVfVVNFUiIsImlhdCI6MTc5Nzk1NTA5NSwiZXhwIjoxNzk4MDQxNDk1fQ.UWrmq4zafWXIpKZ8U6ryfbNfkd8ONecfbpDHMMjn3RwBWH05dl3JDmfenN1DzRrP
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/products/134"
+        name: delete test (admin)
+        meta:
+          id: req_5fb77a77956f463faf776078eee2d957
+          created: 1797956189114
+          modified: 1797956224098
+          isPrivate: false
+          description: ""
+          sortKey: -1797954911894.3281
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 6.00,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1MTAwLCJleHAiOjE3OTgwNDE1MDB9.6RvdhPG8brIQt3xjX8-f222PxOPo1xK0LMCiMO63pwNRLw4pa3EjM-gdkAHbHrKu
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
   - name: Suppliers
     meta:
       id: fld_fe2c7b69e450450e8e754a26c96e41df
@@ -518,3 +731,95 @@ collection:
       modified: 1797370734563
       sortKey: -1797370734563
       description: ""
+  - name: Login
+    meta:
+      id: fld_3588523e5f604962a32a20096a0a4db4
+      created: 1797954897616
+      modified: 1797954897616
+      sortKey: -1797954897616
+      description: ""
+    children:
+      - url: http://localhost:8080/login
+        name: "Login as user "
+        meta:
+          id: req_7a41047529ed4e8d93f2c381252bd19c
+          created: 1797954901136
+          modified: 1797955009478
+          isPrivate: false
+          description: ""
+          sortKey: -1797954901136
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "username": "user",
+              "password": "password"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/login
+        name: Login as admin
+        meta:
+          id: req_91fc1411ef624158a731be57be1c368d
+          created: 1797954906012
+          modified: 1797954986119
+          isPrivate: false
+          description: ""
+          sortKey: -1797911552298.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "username": "admin",
+              "password": "password"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/login
+        name: Invalid Login
+        meta:
+          id: req_a65be127febf47d1b1f688ca39f13e39
+          created: 1797955063863
+          modified: 1797955086587
+          isPrivate: false
+          description: ""
+          sortKey: -1797889877879.75
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "username": "admin",
+              "password": "wrong"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
