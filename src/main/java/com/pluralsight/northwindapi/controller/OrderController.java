@@ -1,7 +1,9 @@
 package com.pluralsight.northwindapi.controller;
 
+import com.pluralsight.northwindapi.exception.InvalidOrderException;
 import com.pluralsight.northwindapi.model.Order;
 import com.pluralsight.northwindapi.model.OrderDetail;
+import com.pluralsight.northwindapi.model.OrderRequest;
 import com.pluralsight.northwindapi.service.OrderService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -60,6 +62,19 @@ public class OrderController {
     public ResponseEntity<Order> addOrder(@RequestBody Order order) {
         Order newOrder = orderService.addOrder(order);
         return ResponseEntity.status(HttpStatus.CREATED).body(newOrder);
+    }
+
+    @PostMapping("/with-details")
+    public ResponseEntity<Order> addOrderWithDetails(@RequestBody OrderRequest request) {
+
+        try {
+            Order savedOrder = orderService.addOrderWithDetails(request);
+
+            return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+
+        } catch (InvalidOrderException e) {
+            return ResponseEntity.badRequest().build();
+        }
     }
 
     @PutMapping("/{id}")
