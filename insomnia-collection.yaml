@@ -823,3 +823,47 @@ collection:
             send: true
             store: true
           rebuildPath: true
+  - name: Order details
+    meta:
+      id: fld_a1b6b0572ec34f6b9c2c98b0b5a85f19
+      created: 1797967235204
+      modified: 1797967235204
+      sortKey: -1797967235204
+      description: ""
+    children:
+      - url: "{{BaseUrl}}/api/orders/10248/details"
+        name: GET  order details
+        meta:
+          id: req_a6a3fe08e553424799014620ad744325
+          created: 1797967263037
+          modified: 1797967323639
+          isPrivate: false
+          description: ""
+          sortKey: -1797967263037
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/orders/1/details"
+        name: "GET  order details (non existant) "
+        meta:
+          id: req_f9fbd66f8aa34eebbdbf2b021a37decc
+          created: 1797967451984
+          modified: 1797967467365
+          isPrivate: false
+          description: ""
+          sortKey: -1797961426353
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
