@@ -2,11 +2,9 @@ package com.pluralsight.northwindapi.controller;
 
 import com.pluralsight.northwindapi.model.Order;
 import com.pluralsight.northwindapi.service.OrderService;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 import java.util.Optional;
@@ -44,5 +42,11 @@ public class OrderController {
     public ResponseEntity<List<Order>> getOrdersByEmployeeId(@PathVariable int employeeId) {
         List<Order> orders = orderService.getOrdersByEmployeeId(employeeId);
         return ResponseEntity.ok(orders);
+    }
+
+    @PostMapping
+    public ResponseEntity<Order> addOrder(@RequestBody Order order) {
+        Order newOrder = orderService.addOrder(order);
+        return ResponseEntity.status(HttpStatus.CREATED).body(newOrder);
     }
 }
