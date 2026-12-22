@@ -867,3 +867,59 @@ collection:
             send: true
             store: true
           rebuildPath: true
+      - url: "{{BaseUrl}}/api/orders/with-details"
+        name: POST for order with details
+        meta:
+          id: req_9c199c3aab984fb4b1a69da76777c4bb
+          created: 1797971694207
+          modified: 1797971760228
+          isPrivate: false
+          description: ""
+          sortKey: -1797964344695
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "customerId": "ALFKI",
+              "employeeId": 1,
+              "items": [
+                {
+                  "productId": 1,
+                  "quantity": 2
+                },
+                {
+                  "productId": 2,
+                  "quantity": 1
+                }
+              ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{BaseUrl}}/api/orders/11078/details"
+        name: GET  order details
+        meta:
+          id: req_170ff7cb75b741a29f3867b7f6e10ca9
+          created: 1797971831482
+          modified: 1797971846887
+          isPrivate: false
+          description: ""
+          sortKey: -1797965803866
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
