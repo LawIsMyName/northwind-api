@@ -25,4 +25,19 @@ public class OrderService {
         return orderRepository.findById(id);
     }
 
+    public Order addOrder(Order order) {
+        order.setOrderId(null);
+        return orderRepository.save(order);
+    }
+
+    public Order updateOrder(int id, Order order) {
+        order.setOrderId(id);
+        return orderRepository.save(order);
+    }
+
+    public void deleteOrder(int id) {
+        orderRepository.deleteById(id);
+    }
 }
+
+
