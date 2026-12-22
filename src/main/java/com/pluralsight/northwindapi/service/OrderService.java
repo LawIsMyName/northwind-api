@@ -46,6 +46,10 @@ public class OrderService {
     public List<Order> getOrdersByEmployeeId(int employeeId) {
         return orderRepository.findByEmployeeId(employeeId);
     }
+
+    public boolean orderExists(int id) {
+        return orderRepository.existsById(id);
+    }
 }
 
 
