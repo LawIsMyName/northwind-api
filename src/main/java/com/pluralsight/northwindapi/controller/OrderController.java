@@ -49,4 +49,15 @@ public class OrderController {
         Order newOrder = orderService.addOrder(order);
         return ResponseEntity.status(HttpStatus.CREATED).body(newOrder);
     }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<Order> updateOrder(@PathVariable int id, @RequestBody Order order) {
+
+        if (!orderService.orderExists(id)) {
+            return ResponseEntity.notFound().build();
+        }
+
+        Order updatedOrder = orderService.updateOrder(id, order);
+        return ResponseEntity.ok(updatedOrder);
+    }
 }
